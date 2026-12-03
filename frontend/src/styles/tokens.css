@@ -1,0 +1,40 @@
+/* StudyMate theme: same variable names as every app using the shared UI kit, StudyMate's own values. */
+
+:root {
+  --paper: #eef0f6;
+  --paper-2: #e3e7f1;
+  --accent: #2f4bc7;
+  --accent-deep: #23379a;
+  --accent-wash: #dce2f7;
+  --ink: #1f2540;
+  --ink-muted: #767c96;
+  --ink-soft: #4a5172;
+  --warm: #f0b674;
+  --warm-ink: #8f5410;
+  --warm-wash: #fbecd8;
+  --white: #fff;
+  --line: #dbe0ec;
+  --line-strong: #c5ccdf;
+  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --fs-root: 16px;
+  --s1: .25rem;
+  --s2: .5rem;
+  --s3: .75rem;
+  --s4: 1rem;
+  --s5: 1.5rem;
+  --s6: 2rem;
+  --s7: 3rem;
+  --s8: 4.5rem;
+  --r-sm: 7px;
+  --r: 12px;
+  --r-lg: 18px;
+  --shadow: 0 1px 0 #1f25400a, 0 18px 40px -24px #1f25404d;
+  --shadow-lift: 0 24px 60px -28px #1f254073;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --sidebar: 236px;
+}
+
+html[data-text=large] {
+  --fs-root: 18.5px;
+}

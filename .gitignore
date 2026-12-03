@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+!.env.example
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+coverage/
+__pycache__/
+.venv/
+release/
+uploads/
+*.db
+
+# Python build and test caches
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
